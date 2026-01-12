@@ -1,0 +1,1 @@
+Placeholder for PWA icons (192x192, 512x512, maskable variants). In a real project, replace these with branded PNG assets.
